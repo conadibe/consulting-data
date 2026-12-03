@@ -102,7 +102,7 @@ async function carregar(){
         igreja:txt(x.igreja||'Não discriminada na planilha'),
         anoConsagracao:txt(x.anoConsagracao||''),
         pendencias:x.pendencias.map(txt),status:txt(x.status||'Pendente')}));
-    el('sourceBadge').textContent='● DADOS REAIS — SOMENTE LEITURA';el('sourceBadge').className='tag';
+    el('sourceBadge').textContent='● ONLINE — SOMENTE LEITURA';el('sourceBadge').className='tag';
     el('updatedAt').textContent='Consulta: '+new Date().toLocaleString('pt-BR')+
       (resposta.meta?.linhasHistoricasIgnoradas !== undefined ?
        ' · Históricos ignorados: '+resposta.meta.linhasHistoricasIgnoradas : '');
